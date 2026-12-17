@@ -394,6 +394,7 @@ Community-maintained plugin marketplaces you can add to access additional plugin
 | Marketplace | Description | Install |
 |-------------|-------------|---------|
 | [ykdojo/claude-code-tips](https://github.com/ykdojo/claude-code-tips?tab=readme-ov-file#install-the-dx-plugin) | dx plugin: GitHub Actions analysis (`/gha`), conversation cloning (`/clone`, `/half-clone`), context handoffs (`/handoff`), Reddit fetching (`/reddit-fetch`) | `claude plugin marketplace add ykdojo/claude-code-tips` then `claude plugin install dx@ykdojo` |
+| [nri99/ruvo](https://github.com/nri99/ruvo#ruvos-command-gate-in-claude-code-or-codex) | ruvo-guard: a PreToolUse hook that asks before destructive shell commands (rm -rf, git reset --hard, force pushes, DROP TABLE, curl \| sh), with the reason. 66 of 68 held-out destructive commands caught, 0 of 82 everyday ones flagged. | `/plugin install ruvo-guard --marketplace nri99/ruvo` |
 
 
 ### Skills & Frameworks
